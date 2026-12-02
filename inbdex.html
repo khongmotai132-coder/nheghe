@@ -1,9 +1,6 @@
-a = [1, 2, 3, 4, 5]
+import numpy as np
 
-tong = sum(a)
-trung_binh = tong / len(a)
-lon_nhat = max(a)
+m = np.array([[1, 2], [3, 4]])
 
-print("Tổng =", tong)
-print("Trung bình =", trung_binh)
-print("Lớn nhất =", lon_nhat)
+print("Tổng hàng:", m.sum(axis=1))  # [3 7]
+print("Tổng cột:", m.sum(axis=0))   # [4 6]
