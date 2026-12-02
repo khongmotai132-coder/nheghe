@@ -1,6 +1,6 @@
 import numpy as np
 
-m = np.array([[1, 2], [3, 4]])
+a = np.random.normal(100, 15, 100)
 
-print("Tổng hàng:", m.sum(axis=1))  # [3 7]
-print("Tổng cột:", m.sum(axis=0))   # [4 6]
+print("Trung bình:", a.mean())
+print("Độ lệch chuẩn:", a.std())
